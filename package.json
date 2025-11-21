@@ -1,10 +1,10 @@
 {
-  "name": "mcp-weibohot-server",
+  "name": "@iflow-mcp/pulse-cn-mcp",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
   "bin": {
-    "mcp-weibohot-server": "./build/index.js"
+    "pulse-cn-mcp": "./build/src/index.js"
   },
   "files": [
     "build"
